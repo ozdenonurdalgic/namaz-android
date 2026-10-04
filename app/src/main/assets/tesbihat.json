@@ -1,0 +1,17 @@
+{
+ "basi": {
+  "arapca": "اَللّٰهُمَّ اَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْاِكْرَامِ",
+  "okunus": "Allâhümme entesselâmü ve minkesselâm. Tebârakte yâ zel celâli vel ikrâm.",
+  "meal": "Allah'ım! Sen Selâm'sın, esenlik Sendendir. Ey celâl ve ikram sahibi, Sen mübareksin."
+ },
+ "ayetelkursi": {
+  "arapca": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ",
+  "okunus": "Allâhü lâ ilâhe illâ hû. Elhayyül kayyûm. Lâ te'huzühû sinetün ve lâ nevm. Lehû mâ fis semâvâti ve mâ fil ard. Men zellezî yeşfeu indehû illâ bi iznih. Ya'lemü mâ beyne eydîhim ve mâ halfehüm. Ve lâ yühîtûne bi şey'in min ilmihî illâ bimâ şâ'. Vesia kürsiyyühüs semâvâti vel ard. Ve lâ yeûdühû hıfzuhümâ. Ve hüvel aliyyül azîm.",
+  "meal": "Allah; O'ndan başka ilah yoktur. Diridir, Kayyûm'dur (her şeyi ayakta tutan). O'nu ne bir uyuklama ne de bir uyku tutar. Göklerde ve yerde ne varsa O'nundur. İzni olmadan O'nun katında şefaat edecek olan kimdir? Onların önlerindekini ve arkalarındakini bilir. Onlar O'nun bilgisinden, dilediği dışında hiçbir şeyi kuşatamazlar. O'nun kürsüsü gökleri ve yeri kaplamıştır; onları korumak O'na ağır gelmez. O yücedir, büyüktür."
+ },
+ "sonu": {
+  "arapca": "لَا اِلٰهَ اِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيرٌ",
+  "okunus": "Lâ ilâhe illallâhü vahdehû lâ şerîke leh. Lehül mülkü ve lehül hamdü ve hüve alâ külli şey'in kadîr.",
+  "meal": "Allah'tan başka ilâh yoktur; O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye gücü yetendir."
+ }
+}
